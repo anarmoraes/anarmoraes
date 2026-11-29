@@ -1,4 +1,4 @@
-# Oii! Eu sou Ana Moraes
+# Hi! I’m Ana Moraes
 
 Graduanda em Engenharia de Software<br>
 Construindo minha trajetória na área de Dados
